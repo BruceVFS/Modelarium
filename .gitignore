@@ -1,0 +1,5 @@
+# Keep local installers, exports and development data out of the repository.
+*.exe
+*.msi
+*.zip
+.modelarium-backup/

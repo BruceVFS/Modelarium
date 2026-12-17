@@ -1,2 +1,60 @@
-# Modelarium
-A free, local-first visual catalogue and print analysis utility for 3D-printing model collections.
+# Modelarium 3D Model Library
+
+**Rediscover your 3D printing collection.**
+
+Modelarium is a free, local-first visual catalogue for your existing 3D-printing files. Browse models by thumbnail, explore your folder hierarchy, search for files and inspect geometry without having to reorganise your collection.
+
+## Get Modelarium
+
+- **Windows Desktop edition** — full-featured edition, including optional Print Analysis. The public installer is being prepared; see [Releases](https://github.com/BruceVFS/Modelarium/releases).
+- **[Launch the Web edition](https://www.faceless.co.za/modelarium/)** — use a supported desktop browser, without installing Modelarium.
+
+**Public beta — v0.4.4.** Windows download is being prepared; check Releases for availability. Feedback is welcome.
+
+## Features
+
+- Visual catalogue of an existing folder-based library
+- Search and file-type filtering
+- STL and 3MF previews and interactive 3D viewing
+- Associated model files and images, including ZIP packages
+- Possible duplicate detection (normalised filename and exact byte size; not a content comparison)
+- Windows Desktop: source-folder and file access through Explorer
+- Windows Desktop: optional local PrusaSlicer-based Print Analysis, estimated print time, filament use, material cost and strategy comparison
+
+## Getting started
+
+1. Open Modelarium Desktop, or launch the Web edition in desktop Chrome or Edge.
+2. Select the root folder containing your model collection. Grant folder access if the browser prompts you.
+3. Allow the library scan and previews to complete.
+4. Browse the gallery, navigate folders or search for a model.
+5. Select a model to inspect its preview and associated files.
+
+Start with a small test folder if you are unfamiliar with the application.
+
+## Requirements
+
+- Windows Desktop edition: Windows x64, with Microsoft Edge WebView2 Runtime. Windows 11 is the tested environment. Initial setup may need internet access to install WebView2.
+- Web edition: desktop Chrome or Edge with local folder access. Firefox and Safari are not supported targets for the current browser-based folder workflow.
+- PrusaSlicer: **not required for the catalogue**. Required only for optional Print Analysis in the Windows Desktop edition.
+
+See the [User guide](docs/USER-GUIDE.md) and [Print Analysis guide](docs/PRINT-ANALYSIS.md).
+
+## Privacy and file safety
+
+Your selected collection remains on your device. Modelarium is designed to read source files without renaming, moving, overwriting or deleting them. The catalogue does not require a cloud database or a Modelarium account. See [Privacy and file safety](docs/PRIVACY.md).
+
+## Current limitations
+
+- ZIP files are catalogued as associated packages; archive contents are not inspected.
+- Scans and generated thumbnails are not persistently cached between sessions. Refresh the catalogue when files change.
+- Grouping is folder-based; manual regrouping is not available.
+- Possible duplicates are suggestions for review, not proof that files are identical.
+- Print Analysis is optional and Windows Desktop-only.
+
+See [release notes](CHANGELOG.md) for details.
+
+## Feedback
+
+Use [GitHub Issues](https://github.com/BruceVFS/Modelarium/issues) to report bugs or suggest improvements. Please do not attach private model files or screenshots containing personal paths or confidential designs.
+
+This repository distributes Modelarium builds and public documentation. It is not the application source-code repository. Free availability does not imply an open-source licence. See the [Modelarium freeware licence](LICENSE.md). Third-party components retain their own licences; applicable notices will accompany the desktop release.
