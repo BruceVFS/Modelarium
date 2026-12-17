@@ -4,6 +4,10 @@
 
 Modelarium is a free, local-first visual catalogue for your existing 3D-printing files. Browse models by thumbnail, explore your folder hierarchy, search for files and inspect geometry without having to reorganise your collection.
 
+![Modelarium gallery with 421 models, 5,549 files and 11 GB of library content](images/01-gallery.webp)
+
+*An example real-world library in Modelarium v0.4.4 for Windows.*
+
 ## Get Modelarium
 
 - **Windows Desktop edition** — full-featured edition, including optional Print Analysis. The public installer is being prepared; see [Releases](https://github.com/BruceVFS/Modelarium/releases).
@@ -20,6 +24,38 @@ Modelarium is a free, local-first visual catalogue for your existing 3D-printing
 - Possible duplicate detection (normalised filename and exact byte size; not a content comparison)
 - Windows Desktop: source-folder and file access through Explorer
 - Windows Desktop: optional local PrusaSlicer-based Print Analysis, estimated print time, filament use, material cost and strategy comparison
+
+## Explore Modelarium
+
+### Keep related files together
+
+One model collection can contain geometry, cover images and ZIP packages. Browse individual files without changing your existing folder structure.
+
+![House Keyrings collection with STL, 3MF, PNG and ZIP files](images/10-mixed-file-collection.webp)
+
+### Inspect models in 3D
+
+Rotate, zoom and pan an expanded STL or supported 3MF preview before opening your usual slicer.
+
+![Expanded 3D preview of the Circuit Tower Lamp Shade](images/03-expanded-viewer.webp)
+
+### Compare print strategies locally
+
+Optional Windows Desktop Print Analysis uses your installed PrusaSlicer and an exported profile. Compare estimated time, filament and material cost for Fast, Balanced, Strength Optimised and Quality Optimised strategies against your baseline.
+
+![Completed baseline and four-strategy comparison](images/05-strategy-comparison.webp)
+
+See the resolved profile settings and a quick comparison against Balanced. Review slicer warnings before choosing settings.
+
+![Analysis settings and strategy insights](images/08-analysis-insights.webp)
+
+*Illustrative results from conventional slicing of the Circuit Tower model with PrusaSlicer 2.9.6; not a vase-mode analysis or measured print results. Estimates depend on the model, profile and material inputs. PrusaSlicer is installed separately.*
+
+### Choose your preferred appearance
+
+Both dark and light themes are available.
+
+![Modelarium light theme and associated model files](images/06-light-theme.webp)
 
 ## Getting started
 
