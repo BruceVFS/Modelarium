@@ -6,7 +6,7 @@ The Windows Desktop edition provides the full Modelarium experience. The Web edi
 
 ## Windows installation
 
-The public v0.4.4 Windows distribution is being prepared. The following instructions apply once it is published.
+The [public v0.4.4 Windows distribution](https://github.com/BruceVFS/Modelarium/releases/download/v0.4.4/Modelarium-v0.4.4-Windows-x64.zip) is available now.
 
 1. Open the [Releases page](https://github.com/BruceVFS/Modelarium/releases).
 2. Read the release notes and download the Windows x64 distribution for the chosen release. If it is supplied as a ZIP, extract it and retain the accompanying licence and notice files.

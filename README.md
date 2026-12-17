@@ -10,10 +10,10 @@ Modelarium is a free, local-first visual catalogue for your existing 3D-printing
 
 ## Get Modelarium
 
-- **Windows Desktop edition** — full-featured edition, including optional Print Analysis. The public installer is being prepared; see [Releases](https://github.com/BruceVFS/Modelarium/releases).
+- **Windows Desktop edition** — full-featured edition, including optional Print Analysis. [Download Windows x64](https://github.com/BruceVFS/Modelarium/releases/download/v0.4.4/Modelarium-v0.4.4-Windows-x64.zip) | [Release notes](https://github.com/BruceVFS/Modelarium/releases/tag/v0.4.4).
 - **[Launch the Web edition](https://www.faceless.co.za/modelarium/)** — use a supported desktop browser, without installing Modelarium.
 
-**Public beta — v0.4.4.** Windows download is being prepared; check Releases for availability. Feedback is welcome.
+**Public beta — v0.4.4.** Windows Desktop is now available for download. Feedback is welcome.
 
 ## Features
 
@@ -93,4 +93,4 @@ See [release notes](CHANGELOG.md) for details.
 
 Use [GitHub Issues](https://github.com/BruceVFS/Modelarium/issues) to report bugs or suggest improvements. Please do not attach private model files or screenshots containing personal paths or confidential designs.
 
-This repository distributes Modelarium builds and public documentation. It is not the application source-code repository. Free availability does not imply an open-source licence. See the [Modelarium freeware licence](LICENSE.md). Third-party components retain their own licences; applicable notices will accompany the desktop release.
+This repository distributes Modelarium builds and public documentation. It is not the application source-code repository. Free availability does not imply an open-source licence. See the [Modelarium freeware licence](LICENSE.md). Third-party components retain their own licences; applicable notices are included in the desktop distribution.
